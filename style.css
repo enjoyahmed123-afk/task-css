@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    height: 50px;
+    background-color: white;
+    box-shadow: 0 2px 5px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;   /* جديد */
+}
+
+.logo {
+    margin-left: 15px;
+}
+
+.logo p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.logo p span {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo p:hover {
+    background-color: rgba(128, 128, 128, 0.786);
+}
+
+.navlinkes {
+    display: flex;
+    justify-content: space-evenly;
+    width: 300px;
+}
+
+.navlinkes span {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.navlinkes span:hover {
+    background-color: rgba(128, 128, 128, 0.682);
+}
+
+/* Banner */
+banner {
+    display: block;
+    margin-bottom: 60px;
+}
+
+.img-banner {
+    background: url('/images/banner.jpg');
+    width: 100%;
+    height: calc(100vh - 50px);  /* تعديل الارتفاع */
+    margin-top: 50px;            /* دفع البانر لأسفل */
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-banner p {
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px 20px;
+    font-size: 2rem;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.img-banner > p > span {
+    font-weight: bold;
+    background-color: #333;
+    padding: 2px 6px;
+    margin-right: 8px;
+    border-radius: 3px;
+}
+/* //Banner */
+
+/* project and imeges */
+.container {
+    width: 95%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.container .chiled1 .title {
+    margin-bottom: 10px;
+    text-transform: capitalize;
+    font-size: larger;
+}
+
+hr {
+    margin: 20px 0;
+    opacity: 0.2;
+}
+
+.imges {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; /* لضمان التوافق مع الشاشات الصغيرة */
+    margin-bottom: 20px;
+}
+
+.imges .chiled-imges {
+    width: calc(100% / 4 - 12px);
+    height: 200px;
+    position: relative;
+    transition: 0.5s all;
+    cursor: pointer;
+    overflow: hidden; /* لمنع تجاوز الصورة */
+    margin-bottom: 20px;
+}
+
+.imges .chiled-imges img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block; /* إزالة الفراغات السفلية */
+}
+
+/* تأثير hover بسيط */
+.imges .chiled-imges:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.imges .chiled-imges .title-imges {
+position: absolute;
+    top: 0px;
+    left: 0px;
+    color: white;
+    background-color: black;
+    padding: 10px 15px;
+}
+.about{
+    margin-top: 30px;
+}
+.about .about-chiled {
+    text-transform: capitalize;
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.about p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 60px;
+}
+
+/* cards */
+.cards {
+    display: flex;
+    gap: 16px; /* مسافة بين البطاقات */
+    width: 100%;
+    flex-wrap: wrap; /* اختياري: للشاشات الصغيرة */
+    margin-bottom: 80px;
+}
+.four-cards {
+    flex: 1 1 calc(25% - 12px); /* يأخذ ربع المساحة ناقص الـ gap */
+    min-width: 200px; /* لمنع التصغير الشديد */
+    box-sizing: border-box;
+}
+.four-cards img {
+    width: 100%;
+    height: auto;        /* يحافظ على النسبة الأصلية */
+    display: block;      /* يزيل الفراغات السفلية */
+    border-radius: 4px;  /* اختياري */
+}
+.four-cards h1 {
+    margin: 15px 0px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: normal;
+}
+.four-cards h5 {
+    margin: 10px 0px;
+    color: #3333339e;
+}
+.four-cards p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+.four-cards button {
+    width: 100%;
+    padding: 7px;
+    border-radius: 10px;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+
+
+}
+.four-cards button:hover {
+    background-color: #3333334f;
+}
+
+.Contact {
+    width: 100%;
+    display: block;
+    margin: 0px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+
+
+
+}
+.Contact h1 {
+    margin-bottom: 10px;
+}
+
+.Contact hr {
+    margin: 20px 0;
+    opacity: 0.2;
+}
+
+.Contact p {
+    margin-bottom: 20px;
+    color: #555;
+}
+.Contact input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box; 
+    margin-bottom: 15px;
+}
+.Contact button{
+    padding: 11px;
+    width: 200px;
+    text-align: center;
+    font-size: larger;
+    color: white;
+    background-color: black;
+    border: none;
+    margin-top: 20px;
+
+}
+.Contact button:hover {
+    background-color: #3333335e
+}
+.Contact .map {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+/* //project and imeges*/
+
+/* footer */
+footer {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 80px;
+    color: white;
+}
+footer a {
+    color: white;
+    cursor: pointer;
+
+}
+footer a:hover {
+    color: green;
+}
+/* //footer */
